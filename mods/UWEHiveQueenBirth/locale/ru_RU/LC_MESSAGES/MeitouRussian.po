@@ -1,0 +1,49 @@
+msgid ""
+msgstr ""
+"Language: ru_RU\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+
+msgid "GIVE BIRTH"
+msgstr "РОДИТЬ"
+
+msgid "Enable Give Birth"
+msgstr "Разрешить роды"
+
+msgid "Shows the GIVE BIRTH button in your queens' inventory windows."
+msgstr "Показана кнопка \"Дайте рождение\" в окнах инвентаря ваших королев."
+
+msgid "Open editor on birth"
+msgstr "Открывать редактор после родов"
+
+msgid "Opens the character editor on each newborn."
+msgstr "Открывает редактор персонажей для каждого новорожденного."
+
+msgid "TOO HUNGRY"
+msgstr "СЛИШКОМ ГОЛОДНА"
+
+msgid "WORKER DRONE (130)"
+msgstr "Рабочий Дрон (130)"
+
+msgid "SOLDIER DRONE (230)"
+msgstr "Солдат Дрон (230)"
+
+msgid "HIVE PRINCE (230)"
+msgstr "ВИЧ-инфицированный принц (230)"
+
+msgid "LOW OIL"
+msgstr "Низкая нефть"
+
+msgid "WORKER DRONE (70 OIL)"
+msgstr "РАБОЧНЫЙ ДРОН (70 масел)"
+
+msgid "SOLDIER DRONE (100 OIL)"
+msgstr "Солдат Дрон (100 масел)"
+
+msgid "HIVE PRINCE (100 OIL)"
+msgstr "ВИЧ-принц (100 масел)"
+
+msgid "west "
+msgstr "запад "
+
+msgid "south "
+msgstr "юг "

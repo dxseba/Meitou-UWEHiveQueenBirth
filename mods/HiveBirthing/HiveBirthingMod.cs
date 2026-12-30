@@ -28,6 +28,7 @@ public abstract class HiveBirthingMod : IMod
 
     public void Initialize(ModContext context)
     {
+        context.AddTranslations("MeitouRussian");
         context.AddSettings(Settings);
 
         var variant = Variant;

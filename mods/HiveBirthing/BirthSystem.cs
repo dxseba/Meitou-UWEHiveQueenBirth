@@ -114,13 +114,13 @@ sealed class BirthSystem(BirthSettings settings, BirthVariant variant, QueenRule
 
         if (Amount(medical, plan.Resource) < kind.Cost)
         {
-            world.Post(plan.Resource == BirthResource.Blood ? $"{queen.Name} has too little oil to give birth." : $"{queen.Name} is too hungry to give birth.");
+            world.Post(plan.Resource == BirthResource.Blood ? (global::Meitou.Localisation.Loc.Language.Code == "ru_RU" ? $"{queen.Name} не хватает масла для родов." : $"{queen.Name} has too little oil to give birth.") : (global::Meitou.Localisation.Loc.Language.Code == "ru_RU" ? $"{queen.Name} слишком голодна, чтобы родить." : $"{queen.Name} is too hungry to give birth."));
             return;
         }
 
         if (Spawn(world, queen.SquadId, table.Next[slot].Position, kind.Template) is not { } newborn)
         {
-            world.Post($"{queen.Name} cannot give birth here.");
+            world.Post((global::Meitou.Localisation.Loc.Language.Code == "ru_RU" ? $"{queen.Name} не может родить здесь." : $"{queen.Name} cannot give birth here."));
             log($"{variant.LogName}: no newborn from {kind.Template} (no walkable point)");
             return;
         }
@@ -129,7 +129,7 @@ sealed class BirthSystem(BirthSettings settings, BirthVariant variant, QueenRule
         medical.KnockOut(variant.QueenKnockout);
         SettleNewborn(world, newborn);
         log($"{variant.LogName}: spawned from {kind.Template} and knocked out for {NewbornKnockout} seconds");
-        world.Post($"{queen.Name} gave birth.");
+        world.Post((global::Meitou.Localisation.Loc.Language.Code == "ru_RU" ? $"{queen.Name} родила." : $"{queen.Name} gave birth."));
     }
 
     /// <summary>
